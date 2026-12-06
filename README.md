@@ -1065,8 +1065,7 @@ Fast volatile memory. SRAM is built into the microcontroller and needs no refres
 
 A file system organizes data on a storage device. Embedded devices need ones designed for the medium: flash wears out and is erased in blocks, so wear leveling and power-loss safety matter more than speed (for example LittleFS, FAT on SD cards, or UBIFS and ext4 on eMMC under Linux). Small microcontrollers often need no file system at all.
 
-- [📝 Flash filesystems](https://hugh712.gitbooks.io/embeddedsystem/content/flash_filesystems.html)
-- [📝 Block filesystems](https://hugh712.gitbooks.io/embeddedsystem/content/block_filesystems.html)
+- [📝 Finding the Best Block Filesystem - Bootlin](https://bootlin.com/pub/conferences/2023/eoss/opdenacker-finding-best-block-filesystem/opdenacker-finding-best-block-filesystem.pdf)
 - [📝 Understanding the UBI File System in Embedded Devices](https://serhack.me/articles/understanding-ubi-file-system-embedded-devices-reolink/)
 - [📝 UBI File System](https://docs.kernel.org/filesystems/ubifs.html)
 - [📝 JFFS : The Journalling Flash File System](https://sourceware.org/jffs2/jffs2-html/)
@@ -1481,7 +1480,7 @@ Shell scripts glue the toolchain together on Linux and in CI: running builds and
 A container image pins the exact compiler, SDK and tool versions, so every developer and CI job builds the same firmware, even years later, and new team members skip a long toolchain setup.
 
 - [🔗 Docker Docs](https://docs.docker.com/get-started/)
-- [🔗 Docker Cheat Sheet](https://docs.docker.com/get-started/docker_cheatsheet.pdf)
+- [🔗 Docker CLI Cheat Sheet](https://www.docker.com/resources/cli-cheat-sheet/)
 - [📝👶 Docker for Dummies](https://dev.to/stevenmcgown/docker-for-dummies-2bff)
 - [🎞️ Introduction to Docker for the Embedded Developer](https://www.youtube.com/watch?v=Fz7ou-VBk-w)
 - [🎞️ Intro to CI/CD Part 1: Getting Started with Docker | Digi-Key Electronics](https://youtu.be/1nxGcfIm-TU)
