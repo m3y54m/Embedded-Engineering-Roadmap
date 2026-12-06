@@ -185,7 +185,6 @@ The [Arduino Core](https://github.com/arduino/ArduinoCore-avr) (the platform-spe
 - [🔗 STM32 World](https://stm32world.com)
 - [🔗 ControllersTech](https://controllerstech.com/)
 - [🔗 Embedded Systems News - CNX Software](https://www.cnx-software.com/)
-- [🔗 Tovior 4-to-16 Layer High-Speed PCB Stackup Selection Guide](https://tovior.com/resources/4-to-16-layer-high-speed-stackup-selection-guide/)
 
 ### 🗺️ Other Helpful Roadmaps
 
@@ -414,6 +413,7 @@ Turning a schematic into a board. Layout, grounding and decoupling decide signal
 - [🎞️💎 9 Simple Tricks to Improve EMC / EMI on Your Boards - Practical examples (with Min Zhang)](https://www.youtube.com/watch?v=Lf51sx6sC0I)
 - [🎞️💎 Many EMC Tips to Help You Design Better PCB Boards (with Keith Armstrong)](https://www.youtube.com/watch?v=gHF5JyJF-N4)
 - [🔗 LearnEMC - EMC Resources](https://learnemc.com/emc-resources)
+- [🔗 Tovior 4-to-16 Layer High-Speed PCB Stackup Selection Guide](https://tovior.com/resources/4-to-16-layer-high-speed-stackup-selection-guide/)
 - [🔗 A Better Way to Build PCBs - Flux AI](https://www.flux.ai/p/)
 - [🔗 EasyEDA](https://easyeda.com/)
 - [🔗 KiCad - Free and open-source schematic capture and PCB design software](https://www.kicad.org/)
