@@ -217,6 +217,7 @@ A lighter alternative to a vendor IDE: extensions add Cortex-M debugging and mic
 - [🔗 STM32 VS Code Extension](https://marketplace.visualstudio.com/items?itemName=stmicroelectronics.stm32-vscode-extension)
 - [🔗 Espressif IDF](https://marketplace.visualstudio.com/items?itemName=espressif.esp-idf-extension)
 - [🔗 MCUXpresso for VS Code](https://marketplace.visualstudio.com/items?itemName=NXPSemiconductors.mcuxpresso)
+- [cisa-kev-nvd-cve-vulnerability-mcp](https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp) - Zero-key MCP server for checking CISA KEV advisories and NVD CVE records in embedded security reviews.
 
 #### 🔵 PlatformIO
 
