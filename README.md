@@ -185,6 +185,7 @@ The [Arduino Core](https://github.com/arduino/ArduinoCore-avr) (the platform-spe
 - [🔗 STM32 World](https://stm32world.com)
 - [🔗 ControllersTech](https://controllerstech.com/)
 - [🔗 Embedded Systems News - CNX Software](https://www.cnx-software.com/)
+- [🔗 Tovior 4-to-16 Layer High-Speed PCB Stackup Selection Guide](https://tovior.com/resources/4-to-16-layer-high-speed-stackup-selection-guide/)
 
 ### 🗺️ Other Helpful Roadmaps
 
