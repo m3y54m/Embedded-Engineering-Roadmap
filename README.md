@@ -383,6 +383,7 @@ Breadboarding is a hands-on approach to prototyping circuits, providing a versat
 
 - [🎞️👶 Everything You Need to Know about Breadboards](https://www.youtube.com/watch?v=mE33WpRWrXs)
 - [🎞️👶 How to Use a Breadboard](https://youtu.be/6WReFkfrUIk)
+- [🔗👶 Will it beep? Breadboard continuity practice](https://www.blackravenai.com/apps/circuit-quest/breadboard-basics/beep/) - Predict which holes are connected, then reveal the metal strips underneath.
 
 #### 🔵 Hardware Design Basics
 
