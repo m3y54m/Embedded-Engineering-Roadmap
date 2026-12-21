@@ -1674,6 +1674,7 @@ A display needs a user interface that fits small RAM and flash, a limited CPU or
 - [🔗 LVGL](https://lvgl.io/)
 - [🔗 TouchGFX](https://support.touchgfx.com/4.20/docs/introduction/welcome)
 - [🎞️ Introduction to Qt / QML (YouTube Playlist)](https://www.youtube.com/playlist?list=PL6CJYn40gN6hdNC1IGQZfVI707dh9DPRc)
+- [📝 Software rendering on the ESP32-S3](https://clocteck.com/blogs/news/esp32-s3-software-3d-rendering) - Advanced case study on scaling frames and drawing a full-resolution HUD with two alternating DMA buffers.
 
 _________________
 
