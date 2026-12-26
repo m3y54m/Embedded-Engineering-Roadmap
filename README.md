@@ -1512,7 +1512,6 @@ Iterative development in short sprints. In embedded projects it has to account f
 Pairs every development stage with a matching test stage. It is common in safety-critical domains such as automotive, medical and aerospace.
 
 - [📝 What is the V model for software development](https://x-engineer.org/v-model-software-development/)
-- [📝 V Model In Software Engineering: Ultimate Guideline](https://biplus.com.vn/v-model-in-software-engineering/)
 
 _________________
 
