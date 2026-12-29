@@ -1089,6 +1089,7 @@ Embedded development often involves simulating or emulating hardware to test and
 - [🔗👶 Circuit Simulator Applet](https://www.falstad.com/circuit/)
 - [🔗👶 Tinkercad](https://www.tinkercad.com/)
 - [🔗👶 Voltsim](https://www.voltsimulator.com/)
+- [🔗👶 GateMeld - Zero-login browser & offline PWA digital logic simulator with K-Map solver and 40 challenges](https://gatemeld.com/)
 - [🔗 Velxio - Arduino & Embedded Board Emulator](https://github.com/davidmonterocrespo24/velxio)
 
 #### 🔵 QEMU
