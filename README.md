@@ -1139,6 +1139,7 @@ Sensors and actuators are the eyes and hands of embedded systems: they gather in
 - [📝 All About Stepper Motors](https://learn.adafruit.com/all-about-stepper-motors)
 - [📝 Using Servos With CircuitPython and Arduino](https://learn.adafruit.com/using-servos-with-circuitpython)
 - [🎞️ Electronic Basics #25: Servos and how to use them](https://youtu.be/J8atdmEqZsc?si=bH_xoIwnAsNU5_lD)
+- [🔗👶 What Cheap Servos Really Lift](https://abdumutalipabay0.github.io/itwalks/servos.html) - Listed torque of 69 hobby servos next to what people measured, with a source for every row.
 - [🎞️ Electronic Basics #24: Stepper Motors and how to use them](https://youtu.be/bkqoKWP4Oy4?si=kvhwykmFZ0UnLDJ7)
 - [🎞️ Electronic Basics #18: DC & Brushless DC Motor + ESC](https://youtu.be/UteZJ_7C4Mg?si=uADPmCaucyWXd8Xe)
 
