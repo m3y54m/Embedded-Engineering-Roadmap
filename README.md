@@ -134,6 +134,7 @@ If you have reservations about relying on AI advice alone, you can also ask real
 To advance your career as an embedded systems engineer, it's essential to stay up to date with industry trends, best practices and new technologies. These resources can help:
 
 - [🔗 EmbeddedJobs](https://embedded.jobs/jobs) - A job board focused exclusively on the embedded systems job market.
+- [🔗 RoleWeek: embedded and firmware jobs](https://roleweek.com/roles/embedded/) - Jobs in the US and Canada posted in the last 7 days, read from employers' own hiring systems. Free, no sign-up.
 - [🔗👶 OhmWork: embedded C interview practice on a simulated STM32](https://ohmwork.io/)
 
 ### 🎥 Courses and YouTube Contents
